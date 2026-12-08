@@ -1,0 +1,68 @@
+Linux Commands Documentation
+1. pwd
+
+Displays the present working directory.
+
+2. whoami
+
+Displays the current logged-in username.
+
+3. uname -a
+
+Displays complete Linux kernel and system information.
+
+4. cat /etc/os-release
+
+Displays the Linux distribution and version.
+
+5. lscpu
+
+Displays CPU architecture and processor information.
+
+6. free -h
+
+Displays RAM and memory usage in readable format.
+
+7. df -h
+
+Displays disk space usage.
+
+8. ps aux
+
+Displays currently running processes.
+
+9. ls -la
+
+Lists files and directories, including hidden files.
+
+10. mkdir
+
+Creates a new directory.
+
+11. touch
+
+Creates an empty file.
+
+12. chmod
+
+Changes file permissions.
+
+13. cd
+
+Changes the current directory.
+
+14. cp
+
+Copies files and directories.
+
+15. mv
+
+Moves or renames files and directories.
+
+16. rm
+
+Removes files or directories.
+
+Conclusion
+
+These Linux commands help users understand system information, manage files, and perform basic system operations.
